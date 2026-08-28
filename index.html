@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>吴卓然 · 小红书 RED Business Trainee 求职作品集</title>
+<!--
+  ============================================================================
+   吴卓然 · 求职作品集 —— 可编辑 / 自包含 / 单文件版（v2：融入真实田野）
+  ----------------------------------------------------------------------------
+  本版在“分析性 Demo”基础上，按 GPT 修改意见 + 本人硕士论文《Burdened
+  Desirability》（雅加达中餐馆参与式观察）重做：
+    · 封面合并“一句核心判断 + 个人研究基础”；
+    · 修正原第 4 页数据逻辑错误（内容电商占比 32% 与 497/577 矛盾，已删除该比率）；
+    · 小红书国际化页的财务/组织传闻降级为“公开里程碑 + 注明非官方”；
+    · 新增【田野观察：三次翻译】【微观田野页】【为什么是小红书】三页独家内容。
+
+  ■ 怎么改文字：每个板块用「 ===== 第 N 页：xxx ===== 」注释隔开，Ctrl+F 搜关键词定位。
+  ■ 怎么插图：<img class="content-img" src="data:image/png;base64,..."> 单文件自包含；
+     或 <img class="content-img" src="./images/xxx.jpg"> 相对路径（与文件同目录）。
+  ■ 怎么预览/导出：浏览器打开即预览；打印→另存为 PDF（已按 A4 分页）。
+  ■ 改完交回，即可做最终排版美化。
+  ============================================================================
+  -->
+<style>
+    :root {
+      --red: #FF2442;
+      --red-dark: #D91A36;
+      --pink: #FFF5F7;
+      --pink-dark: #FFE0E6;
+      --text: #1A1A1A;
+      --text-secondary: #595959;
+      --text-muted: #888888;
+      --border: #E8E8E8;
+      --bg: #FFFFFF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 0;
+      font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+      font-size: 10.5pt; line-height: 1.7; color: var(--text); background: #EFEFEF;
+    }
+    .page {
+      width: 210mm; min-height: 297mm; margin: 12mm auto; padding: 26mm 28mm 22mm 28mm;
+      background: #FFFFFF; box-shadow: 0 2mm 8mm rgba(0,0,0,0.12); position: relative;
+      overflow: hidden; page-break-after: always;
+    }
+    .page:last-child { page-break-after: auto; }
+    @media print {
+      body { background: #FFFFFF; }
+      .page { margin: 0; box-shadow: none; page-break-after: always; }
+      @page { size: A4; margin: 0; }
+    }
+
+    .section-label { font-size: 9.5pt; font-weight: 700; color: var(--red); letter-spacing: 0.22em; text-transform: uppercase; margin-bottom: 8mm; display: block; }
+    .section-title { font-size: 22pt; font-weight: 700; line-height: 1.25; margin: 0 0 8mm 0; }
+    .page-footer { position: absolute; bottom: 10mm; left: 28mm; right: 28mm; font-size: 8pt; color: var(--text-muted); display: flex; justify-content: space-between; align-items: baseline; }
+    .page-num { font-weight: 700; color: var(--red); }
+
+    /* Full-page opening card — visual language adapted from the reference HTML */
+    .cover,
+    .page--hero {
+      height: 297mm;
+      min-height: 297mm;
+      padding: 22mm 18mm 20mm 18mm;
+      background:
+        radial-gradient(ellipse at top right, #FFE4EC 0%, transparent 55%),
+        radial-gradient(ellipse at bottom left, #FFF5F7 0%, transparent 60%),
+        #FFFFFF;
+      display: flex;
+      flex-direction: column;
+    }
+    .cover-label {
+      font-size: 9pt; font-weight: 700; color: var(--red); letter-spacing: 0.18em;
+      text-transform: uppercase; line-height: 1.55; margin: 0 0 20mm 0;
+      border-top: 2px solid var(--red); padding-top: 5mm; width: max-content;
+    }
+    .cover-label .zh { display: block; font-size: 9.5pt; letter-spacing: 0.12em; margin-bottom: 1.5mm; }
+    .cover-title { font-size: 38pt; font-weight: 700; line-height: 1.08; letter-spacing: -0.015em; margin: 0 0 7mm 0; }
+    .cover-subtitle { font-size: 16pt; color: #3D3D3D; font-weight: 500; line-height: 1.4; margin-bottom: 3mm; }
+    .cover-subsub { font-size: 10.5pt; color: #666; margin-bottom: 16mm; }
+    .core-judgment {
+      background: linear-gradient(135deg, var(--red), #FF5571); color: #fff;
+      padding: 7mm 8mm; border-radius: 4px; font-size: 13pt; line-height: 1.6;
+      font-weight: 600; margin-bottom: 0; max-width: 155mm;
+    }
+    .research-base {
+      margin-top: auto; border-top: 1px solid #E5E7EB; padding-top: 7mm;
+      display: flex; flex-wrap: wrap; gap: 2.5mm 7mm; font-size: 9pt; color: #666;
+    }
+    .research-base span { white-space: nowrap; }
+    .research-base b { color: var(--text); }
+    .cover-tags { display: flex; gap: 2.5mm; margin-top: 9mm; flex-wrap: wrap; }
+    .tag {
+      padding: 1.6mm 3.8mm; border-radius: 20mm;
+      background: rgba(255,36,66,.08); border: none; color: var(--red);
+      font-size: 9pt; font-weight: 600;
+    }
+
+    p { margin: 0 0 4mm 0; }
+    .lead { font-size: 11.5pt; line-height: 1.75; color: var(--text-secondary); }
+    .two-col { display: flex; gap: 10mm; } .two-col > div { flex: 1; }
+    .three-col { display: flex; gap: 6mm; } .three-col > div { flex: 1; }
+
+    .metrics { display: flex; gap: 5mm; margin: 8mm 0; }
+    .metric { flex: 1; text-align: center; padding: 6mm 3mm; background: var(--pink); border-radius: 3mm; }
+    .metric .number { font-size: 18pt; font-weight: 700; color: var(--red); line-height: 1.15; margin-bottom: 2mm; white-space: nowrap; }
+    .metric .label { font-size: 9pt; color: var(--text-secondary); line-height: 1.4; }
+
+    .callout { background: var(--pink); border-left: 3px solid var(--red); padding: 5mm 6mm; margin: 6mm 0; border-radius: 0 2mm 2mm 0; }
+    .callout-title { font-size: 10.5pt; font-weight: 700; color: var(--red); margin-bottom: 2mm; }
+    .callout p { margin: 0; }
+
+    .insights { display: flex; flex-direction: column; gap: 6mm; margin-top: 5mm; }
+    .insight { display: flex; gap: 6mm; padding: 5mm 0; border-bottom: 1px solid var(--border); }
+    .insight:last-child { border-bottom: none; }
+    .insight-num { font-size: 22pt; font-weight: 700; color: var(--red); line-height: 1; width: 18mm; flex-shrink: 0; }
+    .insight-body { flex: 1; }
+    .insight-title { font-size: 13pt; font-weight: 700; margin-bottom: 2mm; }
+    .insight-text { font-size: 10.5pt; color: var(--text-secondary); line-height: 1.65; }
+
+    ul.clean { list-style: none; padding: 0; margin: 4mm 0; }
+    ul.clean li { position: relative; padding-left: 5mm; margin-bottom: 2.5mm; color: var(--text-secondary); }
+    ul.clean li::before { content: "●"; position: absolute; left: 0; color: var(--red); font-size: 8pt; top: 1pt; }
+
+    .note { font-size: 9pt; color: var(--text-muted); border-top: 1px solid var(--border); padding-top: 3mm; margin-top: 4mm; }
+    .note strong { color: var(--text-secondary); }
+
+    .pull-quote { font-size: 13pt; font-weight: 600; text-align: center; padding: 8mm 10mm; margin: 8mm 0; position: relative; }
+    .pull-quote::before { content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 30mm; height: 2px; background: var(--red); }
+
+    /* 田野三次翻译 */
+    .translate { display: flex; gap: 5mm; margin-bottom: 6mm; padding-bottom: 6mm; border-bottom: 1px solid var(--border); }
+    .translate:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .t-num { width: 12mm; height: 12mm; border-radius: 50%; background: var(--red); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 14pt; font-weight: 700; flex-shrink: 0; }
+    .t-body h4 { font-size: 12pt; font-weight: 700; margin: 0 0 1mm 0; color: var(--red); }
+    .t-body .en { font-size: 8.5pt; color: var(--text-muted); letter-spacing: 0.1em; margin-bottom: 2mm; text-transform: uppercase; }
+    .t-body p { font-size: 10pt; color: var(--text-secondary); margin: 0 0 2mm 0; line-height: 1.6; }
+    .t-body .biz { font-size: 9.5pt; color: var(--text); background: var(--pink); padding: 2.5mm 3mm; border-radius: 2mm; line-height: 1.55; }
+    .t-body .biz b { color: var(--red); }
+
+    /* 微观田野 vignette */
+    .vignette { background: #FAFAFA; border: 1px solid var(--border); border-left: 4px solid var(--red); border-radius: 0 3mm 3mm 0; padding: 6mm 7mm; font-size: 10.5pt; line-height: 1.8; color: var(--text); }
+    .vignette .scene { font-weight: 700; color: var(--red); margin-bottom: 3mm; display: block; }
+    .fieldnote { margin-top: 5mm; font-size: 9pt; color: var(--text-muted); font-style: italic; }
+
+    .brand-card { background: var(--pink); padding: 5mm; border-radius: 3mm; margin-bottom: 4mm; }
+    .brand-card h4 { font-size: 12pt; font-weight: 700; margin: 0 0 2mm 0; color: var(--red); }
+    .brand-card .tagline { font-size: 10pt; font-weight: 600; margin-bottom: 2mm; }
+    .brand-card ul { margin: 0; padding-left: 4mm; font-size: 9.5pt; color: var(--text-secondary); }
+    .brand-card ul li { margin-bottom: 1mm; }
+
+    .timeline { position: relative; margin: 8mm 0 4mm 0; }
+    .timeline-line { position: absolute; top: 4mm; left: 0; right: 0; height: 2px; background: var(--border); }
+    .timeline-items { display: flex; justify-content: space-between; position: relative; }
+    .timeline-item { flex: 1; text-align: center; position: relative; padding-top: 10mm; }
+    .timeline-item::before { content: ""; position: absolute; top: 2.7mm; left: 50%; transform: translateX(-50%); width: 3mm; height: 3mm; border-radius: 50%; background: var(--red); border: 2px solid white; box-shadow: 0 0 0 1px var(--red); }
+    .timeline-item.highlight::before { width: 4.5mm; height: 4.5mm; top: 2mm; box-shadow: 0 0 0 2px var(--pink-dark); }
+    .timeline-item .date { font-size: 8.5pt; font-weight: 700; color: var(--text); margin-bottom: 1mm; }
+    .timeline-item .event { font-size: 8pt; color: var(--text-secondary); line-height: 1.45; padding: 0 1mm; }
+
+    .funnel { display: flex; flex-direction: column; align-items: center; gap: 2mm; margin: 6mm 0; }
+    .funnel-step { text-align: center; color: white; font-weight: 700; font-size: 10pt; padding: 3mm 0; border-radius: 2mm; background: var(--red); }
+    .funnel-step.s1 { width: 85%; } .funnel-step.s2 { width: 72%; opacity: 0.88; } .funnel-step.s3 { width: 58%; opacity: 0.74; } .funnel-step.s4 { width: 42%; opacity: 0.58; } .funnel-step.s5 { width: 28%; opacity: 0.42; }
+
+    .landscape { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 6mm 0; }
+    .landscape-card { background: var(--pink); border-radius: 3mm; padding: 5mm; }
+    .landscape-card h4 { font-size: 11pt; font-weight: 700; margin: 0 0 1mm 0; }
+    .landscape-card .share { font-size: 20pt; font-weight: 700; color: var(--red); margin-bottom: 1mm; }
+    .landscape-card .desc { font-size: 9pt; color: var(--text-secondary); line-height: 1.5; }
+
+    .source-list { font-size: 9pt; color: var(--text-secondary); }
+    .source-list li { margin-bottom: 3mm; line-height: 1.55; }
+    .source-list .self { color: var(--red); font-weight: 600; }
+
+    .closing-quote { font-size: 15pt; font-weight: 700; text-align: center; margin: 8mm 0 5mm 0; line-height: 1.5; }
+    .why-me { display: flex; gap: 5mm; margin-bottom: 5mm; padding-bottom: 5mm; border-bottom: 1px solid var(--border); }
+    .why-me:last-of-type { border-bottom: none; }
+    .why-num { width: 9mm; height: 9mm; border-radius: 50%; background: var(--red); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 11pt; font-weight: 700; flex-shrink: 0; margin-top: 1mm; }
+    .why-body h4 { font-size: 11pt; font-weight: 700; margin: 0 0 1mm 0; }
+    .why-body p { font-size: 9.8pt; color: var(--text-secondary); margin: 0; line-height: 1.6; }
+
+    .end-page { display: flex; flex-direction: column; justify-content: center; min-height: 200mm; text-align: center; }
+    .end-page .end-text { font-size: 12pt; color: var(--text-secondary); margin-bottom: 12mm; }
+    .end-page .end-name { font-size: 14pt; font-weight: 700; margin-bottom: 2mm; }
+    .end-page .end-contact { font-size: 10pt; color: var(--text-secondary); line-height: 1.8; }
+
+    .content-img { display: block; max-width: 100%; margin: 5mm auto; border-radius: 3mm; border: 1px solid var(--border); }
+    .img-cap { font-size: 8.5pt; color: var(--text-muted); text-align: center; margin: -2mm 0 5mm 0; }
+    .center { text-align: center; }
+
+    /* 我的判断与验证（第 9 页） */
+    .test-card { display: flex; gap: 4mm; padding: 2.8mm 0; border-bottom: 1px solid var(--border); }
+    .test-card:last-of-type { border-bottom: none; }
+    .test-num { font-size: 17pt; font-weight: 700; color: var(--red); line-height: 1; width: 10mm; flex-shrink: 0; }
+    .test-body { flex: 1; }
+    .test-title { font-size: 11pt; font-weight: 700; margin-bottom: 1mm; line-height: 1.3; }
+    .test-row { margin-bottom: 0.8mm; }
+    .test-label { display: inline-block; font-size: 7.5pt; font-weight: 700; letter-spacing: 0.04em; padding: 0.5mm 1.8mm; border-radius: 1.5mm; margin-bottom: 0.4mm; }
+    .test-label.assume { background: var(--pink-dark); color: var(--red-dark); }
+    .test-label.validate { background: #F2F2F2; color: var(--text-secondary); }
+    .test-row p { font-size: 8.8pt; color: var(--text-secondary); margin: 0; line-height: 1.45; }
+    .test-metrics { font-size: 7.8pt; color: var(--text-muted); line-height: 1.35; }
+
+
+    /* ============================================
+       FULL-PAGE END CARD
+       ============================================ */
+    .page--end {
+      height: 297mm;
+      min-height: 297mm;
+      padding: 22mm 18mm;
+      background:
+        radial-gradient(ellipse at center, #FFB6C1 0%, transparent 70%),
+        #FF2442;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+    }
+    .page--end::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 30%, rgba(255,255,255,.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(255,255,255,.10) 0%, transparent 50%);
+      z-index: 0;
+      pointer-events: none;
+    }
+    .page--end > * { position: relative; z-index: 1; }
+    .end__big { font-size: 32pt; font-weight: 700; line-height: 1.2; margin-bottom: 8mm; }
+    .end__small { color: rgba(255,255,255,.86); font-size: 11pt; line-height: 1.6; margin-bottom: 2mm; }
+    .end__contact {
+      margin-top: 22mm; border-top: 1px solid rgba(255,255,255,.30);
+      padding-top: 8mm; max-width: 145mm;
+    }
+    .end__contact-row { display: flex; margin-bottom: 3mm; align-items: baseline; }
+    .end__contact-row > span:first-child {
+      width: 18mm; flex: 0 0 18mm; color: rgba(255,255,255,.62); font-size: 9pt;
+    }
+    .end__contact-row > span:last-child { color: #fff; font-size: 10pt; }
+    .end__footer {
+      margin-top: 13mm; display: flex; justify-content: space-between;
+      color: rgba(255,255,255,.62); font-size: 8.5pt;
+      border-top: 1px solid rgba(255,255,255,.22); padding-top: 4mm;
+    }
+
+    /* 编辑模式下也保持最后一页红色 */
+    .edit-mode .page--end {
+      background:
+        radial-gradient(ellipse at center, #FFB6C1 0%, transparent 70%),
+        #FF2442;
+      color: white;
+    }
+
+    /* 屏幕预览：完整显示首尾页，并保持最后一页红色 */
+    @media screen {
+      .cover, .page--hero, .page--end {
+        height: 297mm !important;
+        min-height: 297mm !important;
+      }
+      .page--end {
+        background:
+          radial-gradient(ellipse at center, #FFB6C1 0%, transparent 70%),
+          #FF2442;
+        color: white;
+      }
+    }
+
+    @media print {
+      .cover, .page--hero, .page--end {
+        height: 297mm !important;
+        min-height: 297mm !important;
+      }
+      .page--end {
+        background:
+          radial-gradient(ellipse at center, #FFB6C1 0%, transparent 70%) !important,
+          #FF2442 !important;
+        color: white !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+  
+
+/* =====================================================================
+   FINAL STRUCTURE OVERRIDES — hero / preface / cover-letter / end card
+   Visual language follows the user-provided reference HTML.
+   ===================================================================== */
+
+/* HERO — reference layout */
+.page--hero {
+    height: 297mm;
+    min-height: 297mm;
+    padding: 22mm 18mm;
+    background:
+        radial-gradient(ellipse at top right, #FFE4EC 0%, transparent 55%),
+        radial-gradient(ellipse at bottom left, #FFF5F7 0%, transparent 60%),
+        #fff;
+    display: flex;
+    flex-direction: column;
+}
+.hero__small-tag {
+    color: #FF2442;
+    font-size: 9.5pt;
+    letter-spacing: 0.12em;
+    font-weight: 700;
+    border-top: 2px solid #FF2442;
+    padding-top: 5mm;
+    width: 36mm;
+    margin-bottom: 22mm;
+}
+.hero__title {
+    font-size: 38pt;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    margin: 0 0 7mm 0;
+    color: #1A1A1A;
+    line-height: 1.1;
+}
+.hero__subtitle {
+    font-size: 16pt;
+    color: #3D3D3D;
+    font-weight: 400;
+    margin: 0 0 12mm 0;
+    line-height: 1.4;
+    max-width: 145mm;
+}
+.hero__sub {
+    color: #555;
+    font-size: 10.5pt;
+    margin: 0 0 30mm 0;
+}
+.hero__meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-top: 1px solid #E5E7EB;
+    padding-top: 8mm;
+}
+.hero__author { display: flex; gap: 5mm; align-items: center; }
+.hero__avatar {
+    width: 18mm; height: 18mm;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #FF2442, #FFB6C1);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 13pt;
+    letter-spacing: 0.04em;
+}
+.hero__name { font-size: 13pt; font-weight: 700; color: #1A1A1A; }
+.hero__role { font-size: 9pt; color: #666; margin-top: 1mm; }
+.hero__date { text-align: right; font-size: 9.5pt; color: #3D3D3D; }
+.hero__date-sub { color: #888; font-size: 8.5pt; margin-top: 1mm; }
+.hero__chips { margin-top: 12mm; }
+.chip {
+    display: inline-block;
+    padding: 1.4mm 3.5mm;
+    margin-right: 2mm;
+    margin-bottom: 2mm;
+    background: rgba(255, 36, 66, 0.08);
+    color: #FF2442;
+    font-size: 9pt;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* PREFACE — intentionally short and airy */
+.page--about { padding-top: 28mm; }
+.section-eyebrow {
+    color: #FF2442;
+    font-size: 9pt;
+    letter-spacing: 0.16em;
+    font-weight: 700;
+    margin-bottom: 4mm;
+}
+.preface-lead {
+    margin: 12mm 0 8mm 0;
+    font-size: 15pt;
+    line-height: 1.55;
+    max-width: 138mm;
+}
+.page--about > p:not(.preface-lead) {
+    max-width: 145mm;
+    font-size: 10.8pt;
+    line-height: 1.8;
+    color: #3D3D3D;
+    margin-bottom: 6mm;
+}
+.preface-note {
+    margin-top: 12mm;
+    max-width: 145mm;
+    padding: 5mm 6mm;
+    background: #F9FAFB;
+    border-left: 3px solid #FF2442;
+}
+.preface-note__label {
+    color: #FF2442;
+    font-weight: 700;
+    font-size: 8.5pt;
+    letter-spacing: .10em;
+    margin-bottom: 2mm;
+}
+.preface-note p { margin: 0; font-size: 9.5pt; line-height: 1.65; color: #595959; }
+
+/* Part 2 / cover-letter blocks from the reference visual system */
+.letter-meta {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #E5E7EB;
+    border-bottom: 1px solid #E5E7EB;
+    padding: 3mm 0;
+    margin-bottom: 6mm;
+    color: #666;
+    font-size: 9.5pt;
+}
+.h3 {
+    font-size: 13pt;
+    font-weight: 700;
+    color: #1A1A1A;
+    margin: 8mm 0 3mm 0;
+    position: relative;
+    padding-left: 5mm;
+    page-break-after: avoid;
+}
+.h3::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 1mm;
+    width: 3mm; height: 4mm;
+    background: #FF2442;
+}
+.h3--letter { color: #FF2442; }
+.h3--letter::before { background: #1A1A1A; }
+.figure {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 5mm 0 5mm 0;
+    border-radius: 4px;
+    page-break-inside: avoid;
+}
+.figure--timeline { margin-top: 4mm; margin-bottom: 4mm; }
+.quote {
+    margin: 3mm 0;
+    padding: 4mm 5mm 4mm 6mm;
+    border-left: 4px solid #FF2442;
+    background: #FFF9FA;
+    font-size: 10pt;
+    color: #1A1A1A;
+    line-height: 1.6;
+    page-break-inside: avoid;
+}
+.quote--letter {
+    background: #FAFAFA;
+    border-left-color: #1A1A1A;
+    font-style: normal;
+    font-weight: 500;
+}
+.signature {
+    margin-top: 8mm;
+    padding-left: 4mm;
+    border-left: 3px solid #FF2442;
+}
+.signature--letter { margin-top: 7mm; }
+.signature__name { font-size: 12pt; font-weight: 700; color: #1A1A1A; }
+.signature__meta { font-size: 9pt; color: #666; margin-top: 1mm; }
+
+/* END PAGE — exact reference visual direction */
+.page--end {
+    height: 297mm;
+    min-height: 297mm;
+    padding: 22mm 18mm;
+    background:
+        radial-gradient(ellipse at center, #FFB6C1 0%, transparent 70%),
+        #FF2442;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+.page--end::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 20% 30%, rgba(255,255,255,0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(255,255,255,0.1) 0%, transparent 50%);
+    z-index: 0;
+}
+.page--end > * { position: relative; z-index: 1; }
+.end__big { font-size: 32pt; font-weight: 700; margin-bottom: 12mm; }
+.end__small { color: rgba(255,255,255,0.85); font-size: 10pt; margin-bottom: 1.5mm; }
+.end__contact {
+    margin-top: 22mm;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 8mm;
+    max-width: 130mm;
+}
+.end__contact-row { display: flex; margin-bottom: 3mm; }
+.end__contact-row > span:first-child {
+    width: 16mm;
+    flex: 0 0 16mm;
+    color: rgba(255,255,255,0.6);
+    font-size: 9pt;
+}
+.end__contact-row > span:last-child { font-size: 10pt; color: white; }
+.end__footer {
+    margin-top: 12mm;
+    display: flex;
+    justify-content: space-between;
+    color: rgba(255,255,255,0.6);
+    font-size: 8.5pt;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 4mm;
+}
+
+/* Keep the red end page in editing/screen preview even when .page defaults to white */
+.edit-mode .page--end {
+    background:
+        radial-gradient(ellipse at center, #FFB6C1 0%, transparent 70%),
+        #FF2442;
+    color: white;
+}
+@media screen {
+    .page--hero, .page--end {
+        height: 297mm !important;
+        min-height: 297mm !important;
+    }
+    .page--end {
+        background:
+            radial-gradient(ellipse at center, #FFB6C1 0%, transparent 70%),
+            #FF2442;
+        color: white;
+    }
+}
+@media print {
+    .page--hero, .page--end {
+        height: 297mm !important;
+        min-height: 297mm !important;
+    }
+    .page--end {
+        background:
+            radial-gradient(ellipse at center, #FFB6C1 0%, transparent 70%) !important,
+            #FF2442 !important;
+        color: white !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}
+
+
+/* ===================== Part 2 国际化时间线（替代图片版） ===================== */
+.intl-timeline-wrap {
+  margin: 5mm 0 6mm 0;
+  page-break-inside: avoid;
+}
+.intl-timeline-title {
+  color: #B91C32;
+  font-size: 12.5pt;
+  font-weight: 700;
+  margin-bottom: 3mm;
+}
+.intl-timeline {
+  display: flex;
+  gap: 3mm;
+  align-items: stretch;
+}
+.intl-card {
+  flex: 1 1 0;
+  min-width: 0;
+  position: relative;
+  border: 1px solid #E2E5EA;
+  border-radius: 4mm;
+  padding: 5mm 4.5mm 4.5mm 4.5mm;
+  background: #fff;
+}
+.intl-card:not(.intl-card--last)::after {
+  content: "";
+  position: absolute;
+  right: -3.2mm;
+  top: 50%;
+  width: 0;
+  height: 0;
+  border-top: 3.2mm solid transparent;
+  border-bottom: 3.2mm solid transparent;
+  border-left: 3.2mm solid #FF2442;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+.intl-date {
+  color: #FF2442;
+  font-size: 15pt;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1;
+  margin-bottom: 3mm;
+  letter-spacing: -0.02em;
+}
+.intl-head {
+  font-size: 9.3pt;
+  font-weight: 700;
+  color: #1A1A1A;
+  line-height: 1.35;
+  margin-bottom: 2mm;
+}
+.intl-head em {
+  font-style: italic;
+  font-weight: 700;
+}
+.intl-body {
+  color: #6B7280;
+  font-size: 7.8pt;
+  line-height: 1.55;
+}
+.intl-source-note {
+  margin-top: 2.2mm;
+  color: #8A8A8A;
+  font-size: 7.5pt;
+}
+</style>
+</head>
+<body>
+<!-- ===================== 第 1 页：封面 + 核心判断 + 研究基础 ===================== -->
+<section class="page page--hero">
+<div class="hero__small-tag">求职作品集 · APPLICATION PORTFOLIO</div>
+<h1 class="hero__title">从被看见到被选择</h1>
+<h2 class="hero__subtitle">印尼内容电商与中国品牌本地化观察</h2>
+<p class="hero__sub">一份为<strong style="color:#FF2442;">小红书 RED Business Trainee</strong>准备的 Demo · 附中文 Cover Letter</p>
+<div class="hero__meta">
+<div class="hero__author">
+<div class="hero__avatar">WZ</div>
+<div>
+<div class="hero__name">吴卓然</div>
+<div class="hero__role">IHEID 人类学与社会学硕士</div>
+</div>
+</div>
+<div class="hero__date">
+<div>完成于 2026 年 8 月</div>
+<div class="hero__date-sub">日惹 — 雅加达 — 日内瓦</div>
+</div>
+</div>
+<div class="hero__chips">
+<span class="chip">种草</span>
+<span class="chip">本地化</span>
+<span class="chip">国际化</span>
+<span class="chip">商业化</span>
+</div>
+</section><section class="page page--about">
+<div class="section-eyebrow">PREFACE · 前言</div>
+<h2 class="section-title">关于这份 Demo</h2>
+<p class="preface-lead">简历可以交代我做过什么，这份 Demo 更想展示我<strong>如何看问题</strong>。</p>
+<p>Part 1 以印度尼西亚为样本，把公开市场资料、平台观察与雅加达一线田野放在一起，讨论内容如何把品牌从“被看见”推向“被选择”，以及跨境生意为什么最终仍要落到本地组织、信任与履约。</p>
+<p>Part 2 放在参考来源之后：保留我对小红书国际化时机的关注，并用一段很短的自荐说明，我为什么希望把人类学训练、内容电商经验与跨文化协作能力带到 RED Business Trainee。</p>
+<div class="preface-note">
+<div class="preface-note__label">READING NOTE</div>
+<p>市场数据均来自公开可核查资料；田野部分来自本人硕士论文与参与式观察；事实、分析推论与待验证假设尽量分开呈现。</p>
+</div>
+<div class="page-footer">
+<span>从被看见到被选择 · 关于这份 Demo</span>
+<span class="page-num">02 / 11</span>
+</div>
+</section>
+<!-- ===================== 第 2 页：印尼市场基本面（已修正数据） ===================== -->
+<section class="page">
+<span class="section-label">M A R K E T · 市场基本面</span>
+<h2 class="section-title">印尼：东南亚最大的数字市场，<br/>不过“最大”≠“最快”</h2>
+<div class="metrics">
+<div class="metric">
+<div class="number">2.85 亿</div>
+<div class="label">人口（东盟第一）</div>
+</div>
+<div class="metric">
+<div class="number">74.6%</div>
+<div class="label">互联网渗透率</div>
+</div>
+<div class="metric">
+<div class="number">30.4 岁</div>
+<div class="label">人口中位年龄（年轻化）</div>
+</div>
+<div class="metric">
+<div class="number">577 亿</div>
+<div class="label">2025 平台电商 GMV（美元，占东南亚 37%）</div>
+</div>
+</div>
+<div class="two-col" style="margin-top: 6mm;">
+<div>
+<h3 style="font-size: 12pt; font-weight: 700; margin-bottom: 3mm;">结构效率，而非用户红利</h3>
+<ul class="clean">
+<li>内容 / 社媒已成高频、长尾商品的重要“发现入口”：东南亚视频电商交易约 26 亿笔、同比 +90%，但后半段（支付 / 履约 / 退换）仍由本地平台与基础设施承接。</li>
+<li>2025 年印尼平台电商 GMV 同比仅 +2.2%–5%，远低于区域平均（+22.8%）；Bukalapak 退出、Tokopedia GMV 理性化，进入“存量整合期”。</li>
+<li>未来增量来自如何把内容、信任与履约更紧地连在一起。</li>
+</ul>
+</div>
+<div>
+<div style="background: var(--pink); padding: 5mm; border-radius: 3mm; height: 100%;">
+<p style="font-weight: 700; color: var(--red); margin-bottom: 3mm;">年轻 + 移动优先 + 生活在社媒里</p>
+<p style="font-size: 10pt; color: var(--text-secondary);">这是“种草”文化天然的土壤。手机同时是钱包、社交场、购物车和娱乐室——内容前移了“发现—信任”的决策链路。</p>
+</div>
+</div>
+</div>
+<div class="note" style="margin-top: 8mm;">
+<strong>PS：关于统计口径</strong><br/>
+    e-Conomy SEA 把统计边界放宽后，2025 年印尼电商总 GMV 约 710 亿美元；本文以 Momentum Works“平台电商 577 亿”为基准，两者范围不同，不混算。视频电商交易与增速为东南亚口径，印尼为其中主要组成市场。
+  </div>
+<div class="page-footer">
+<span>从被看见到被选择 · 数据截至 2026.08</span>
+<span class="page-num">03 / 11</span>
+</div>
+</section>
+<!-- ===================== 第 3 页：用户决策链路 ===================== -->
+<section class="page">
+<span class="section-label">F U N N E L · 用户决策链路</span>
+<h2 class="section-title">内容前移了“发现—信任”的决策链路</h2>
+<div style="display: flex; gap: 8mm; align-items: flex-start; margin: 6mm 0;">
+<div style="flex: 1;">
+<div class="funnel">
+<div class="funnel-step s1">发现 · 社媒 / 短视频种草</div>
+<div class="funnel-step s2">信任 · KOL 与亲友推荐</div>
+<div class="funnel-step s3">比较 · 比价与评论核查</div>
+<div class="funnel-step s4">交易 · 平台下单</div>
+<div class="funnel-step s5">再传播 · 社群晒单</div>
+</div>
+</div>
+<div style="flex: 1.2;">
+<div class="callout">
+<div class="callout-title">关键判断</div>
+<p style="font-size: 10pt; line-height: 1.65;">
+          内容贯穿“发现—信任—再传播”全过程，未必立刻带来订单，却把“看起来不错”推进成“想搜一下、比一比、看看评论”。当模糊的兴趣变成可搜索、可验证的念头，内容才真正进入购买过程；但支付、履约、退换仍由本地平台承接。
+        </p>
+</div>
+</div>
+</div>
+<div class="metrics" style="margin-top: 4mm;">
+<div class="metric">
+<div class="number">26 亿</div>
+<div class="label">视频电商交易笔数（东南亚口径）</div>
+</div>
+<div class="metric">
+<div class="number">+90%</div>
+<div class="label">交易量同比增速（东南亚口径）</div>
+</div>
+<div class="metric">
+<div class="number">4.5–6</div>
+<div class="label">美元低客单价区间</div>
+</div>
+<div class="metric">
+<div class="number">88%</div>
+<div class="label">城市直播购物者直播后仍会搜索（区域研究）</div>
+</div>
+</div>
+<p style="font-size: 10pt; color: var(--text-secondary); margin-top: 5mm;">
+    低客单价意味着用户高度关注价格、优惠与履约成本。后半段（支付、履约、退换）是传统平台的护城河——这也正是“被看见”与“被选择”之间的关键距离。
+  </p>
+<div class="page-footer">
+<span>从被看见到被选择 · 数据截至 2026.08</span>
+<span class="page-num">04 / 11</span>
+</div>
+</section>
+<!-- ===================== 第 4 页：平台格局 ===================== -->
+<section class="page">
+<span class="section-label">L A N D S C A P E · 平台格局</span>
+<h2 class="section-title">从货架到内容：边界正在融合，<br/>但路径不同、不可二分</h2>
+<div class="landscape">
+<div class="landscape-card">
+<div class="share">~54%</div>
+<h4>Shopee</h4>
+<p class="desc"><strong>货架 → 内容</strong><br/>强化 Shopee Video、直播与推荐流，把“人找货”前移为“货找人”。</p>
+</div>
+<div class="landscape-card">
+<div class="share">快速逼近</div>
+<h4>TikTok Shop × Tokopedia</h4>
+<p class="desc"><strong>内容 → 货架</strong><br/>2023.10 因监管停摆，12 月控股 Tokopedia（75%）复运；2025.6 KPPU 附条件批准至 2027.6。</p>
+</div>
+<div class="landscape-card">
+<div class="share">较小</div>
+<h4>Lazada</h4>
+<p class="desc"><strong>品牌 / 高客单</strong><br/>退守品牌化与高客单策略，避开低价红海。</p>
+</div>
+<div class="landscape-card">
+<div class="share">新兴</div>
+<h4>Lemon8</h4>
+<p class="desc"><strong>生活方式发现</strong><br/>字节旗下，产品形态与小红书相似；社区生态与交易闭环尚未成熟。</p>
+</div>
+</div>
+<div class="callout" style="margin-top: 6mm;">
+<p><strong>头部平台高度集中：</strong>Shopee、TikTok Shop + Tokopedia 与 Lazada 正从不同方向收紧同一条“发现—信任—交易”闭环。</p>
+</div>
+<!-- 【图表占位】平台份额条形图，美化阶段可重做 -->
+<div style="margin-top: 6mm; text-align: center;">
+<svg height="190" viewbox="0 0 430 190" width="430">
+<text fill="#1A1A1A" font-size="11" font-weight="700" text-anchor="middle" x="215" y="18">2025 印尼平台电商市场份额示意</text>
+<rect fill="#FF2442" height="26" rx="3" width="250" x="40" y="38"></rect>
+<text fill="white" font-size="10" font-weight="700" x="55" y="55">Shopee ~54%</text>
+<rect fill="#FF6B80" height="26" rx="3" width="180" x="40" y="74"></rect>
+<text fill="white" font-size="10" font-weight="700" x="55" y="91">TikTok + Tokopedia ~30%+</text>
+<rect fill="#999999" height="26" rx="3" width="40" x="40" y="110"></rect>
+<text fill="#595959" font-size="10" font-weight="700" x="86" y="127">Lazada 较小</text>
+<rect fill="#E8E8E8" height="18" rx="3" width="20" x="40" y="146"></rect>
+<text fill="#595959" font-size="9" x="66" y="159">其他（含 Lemon8 等新兴内容平台）</text>
+<line stroke="#E8E8E8" stroke-width="1" x1="40" x2="40" y1="34" y2="175"></line>
+<line stroke="#E8E8E8" stroke-width="1" x1="40" x2="300" y1="173" y2="173"></line>
+<text fill="#888" font-size="8" x="40" y="186">0%</text>
+<text fill="#888" font-size="8" x="290" y="186">~60%</text>
+</svg>
+</div>
+<div class="page-footer">
+<span>从被看见到被选择 · 数据截至 2026.08</span>
+<span class="page-num">05 / 11</span>
+</div>
+</section>
+<!-- ===================== 第 5 页：中国品牌路径 ===================== -->
+<section class="page">
+<span class="section-label">B R A N D S · 中国品牌路径</span>
+<h2 class="section-title">从“被看见”到“被选择”：规模、渠道与忠诚</h2>
+<div class="two-col" style="margin-top: 5mm;">
+<div class="brand-card">
+<h4>Mixue 蜜雪冰城</h4>
+<div class="tagline">低价供应链 + 加盟 + 雪王 IP</div>
+<ul>
+<li>2024 年 9 月在印尼达到 <strong>2,667 家</strong>门店（公开报道）。</li>
+<li>约 1 美元价位的主力单品降低试购门槛。</li>
+<li>加盟与供应链支撑快速扩张；雪王 IP、主题曲与密集门店形成反复可见性。</li>
+<li>全菜单、原料及流程的清真（Halal）认定，是进入大众消费场景的信任前提。</li>
+<li>但 2025 年海外净关店 428 家——铺店速度 ≠ 单店健康度 / 品牌忠诚。</li>
+</ul>
+</div>
+<div class="brand-card">
+<h4>MINISO 名创优品</h4>
+<div class="tagline">可负担设计 + IP + 体验零售</div>
+<ul>
+<li>2017 年进入，2024 年印尼约 <strong>300 家</strong>、覆盖 <strong>130 城</strong>（公开报道）。</li>
+<li>IP 联名 + 本地代言，把门店做成可拍可分享的内容场。</li>
+<li>长期表现取决于热门 IP 生命周期、库存与会员复购。</li>
+</ul>
+
+</div>
+</div>
+<div class="pull-quote">
+    规模让品牌“被看见”，只有本地化与履约才能让品牌“被持续选择”。
+  </div>
+<div class="page-footer">
+<span>从被看见到被选择 · 数据截至 2026.08</span>
+<span class="page-num">06 / 11</span>
+</div>
+</section>
+<!-- ===================== 第 6 页：田野观察 · 三次翻译（独家） ===================== -->
+<section class="page" style="padding-top: 22mm; padding-bottom: 16mm;">
+<span class="section-label">F I E L D W O R K · 田野观察</span>
+<h2 class="section-title" style="font-size: 20pt; margin-bottom: 4mm;">从进入市场到扎根市场：<br/>跨境生意需要完成三次“翻译”</h2>
+<div class="callout" style="margin-top: 0; margin-bottom: 4.5mm; padding: 4mm 5mm;">
+<p style="font-size: 10.2pt; line-height: 1.55;"><strong>内容和渠道决定品牌如何进入市场，一线组织决定它能否真正扎下去。</strong></p>
+</div>
+<p class="lead" style="margin-bottom: 4.5mm; font-size: 9.8pt; line-height: 1.6;">
+    在印度尼西亚生活的六个月里，我进入雅加达一家新开业的中资餐饮企业进行参与式观察，实际参与服务、点单、配送与日常运营。这个微观案例让我看到：商业模式进入陌生市场后，并不会自动复制成功，它还需要在客户关系、组织协作和文化边界中被重新组织。
+  </p>
+<div class="translate" style="padding-bottom: 4.5mm; margin-bottom: 4.5mm;">
+<div class="t-num">1</div>
+<div class="t-body">
+<div class="en">Relationship · 个人信用 → 客户信任</div>
+<h4>关系翻译：把个人信用转化为稳定的客户信任</h4>
+<p>餐厅六个包间贡献了主要收入，重要订单主要来自商会、同乡与中国企业圈。老板通过邀请、宴请、敬酒和亲自接待带来第一批客户，但真正让体验持续下去的，是前厅员工对菜品、服务节奏、隐含需求与突发问题的处理。</p>
+<div class="biz"><b>商业启示：</b>在品牌认知尚未建立的新市场，人际关系可以完成冷启动；但要实现规模化，企业必须把个人信用进一步沉淀为稳定的产品体验、用户口碑与可复制的客户运营机制。</div>
+</div>
+</div>
+<div class="translate" style="padding-bottom: 4.5mm; margin-bottom: 4.5mm;">
+<div class="t-num">2</div>
+<div class="t-body">
+<div class="en">Organization · 本地经验 → 决策能力</div>
+<h4>组织翻译：把本地经验转化为决策能力</h4>
+<p>在每周末几百份盒饭的企业订单中，本地员工几乎无需额外指令，就自行完成分装、搭配、计数、封口与配送协调。但在对本地员工的信任仍在建立时，老板把现场监督交给了彼时刚加入、尚未熟悉流程的我。精通中文的印尼经理的价值也远不只是语言翻译：她把老板的要求变成可执行任务，也把员工的迟疑、客户需求与现场情绪重新传回管理层。</p>
+<div class="biz"><b>商业启示：</b>当地员工和运营者不应只是总部策略的执行端。他们掌握着最接近市场的知识；只有让这些知识进入决策与反馈机制，本地化才能真正成为组织能力。</div>
+</div>
+</div>
+<div class="translate" style="padding-bottom: 0; margin-bottom: 0; border-bottom: none;">
+<div class="t-num">3</div>
+<div class="t-body">
+<div class="en">Culture · 品牌标准 → 当地实践</div>
+<h4>文化翻译：把品牌标准转化为当地实践</h4>
+<p>着装、祷告时间、猪肉处理与员工餐等问题，不断影响餐厅的品牌形象、排班效率和员工体验。同一项经营标准，在中国老板眼中可能意味着“专业”，在当地员工眼中却同时涉及收入、家庭期待、宗教边界与个人选择。</p>
+<div class="biz"><b>商业启示：</b>文化差异不是开业前做完一次调研就能解决的问题，而会每天在产品、服务、管理与员工关系中重新出现。真正的本地化，需要判断哪些品牌标准必须保留、哪些可以调整，以及调整成本最终由谁承担。</div>
+</div>
+</div>
+<div class="page-footer">
+<span>从被看见到被选择 · 一手来源：作者硕士论文（2026）</span>
+<span class="page-num">07 / 11</span>
+</div>
+</section>
+<!-- ===================== 第 7 页：微观田野页（独家·个人） ===================== -->
+<!-- ===================== 第 8 页：为什么是小红书商业培训生（动机） ===================== -->
+<!-- ===================== 第 9 页：我的判断与验证（新加·深度页） ===================== -->
+<section class="page" style="padding-top: 22mm; padding-bottom: 14mm;">
+<span class="section-label">W H A T   I   W O U L D   T E S T · 我的判断与验证</span>
+<h2 class="section-title">把问题往前推进一步</h2>
+<p class="lead" style="margin-bottom: 3.5mm; font-size: 10.5pt;">基于公开资料，如果以印尼作为一个假设性的测试市场，我会先判断<b>内容能否产生购买意图、本地化如何承接信任、平台需要把交易链路做到哪一段</b>。</p>
+<div class="test-card">
+<div class="test-num">01</div>
+<div class="test-body">
+<div class="test-title">内容到底有没有制造“可继续验证的购买意图”？</div>
+<div class="test-row">
+<span class="test-label assume">我的假设</span>
+<p>内容的第一层商业价值，未必是让用户当场下单，而是让用户开始搜索、比较、收藏、询价。</p>
+</div>
+<div class="test-row">
+<span class="test-label validate">我会怎么验证</span>
+<p>选几个生活方式品类，对比不同内容曝光后的指标——<span class="test-metrics">品牌词搜索提升 / 收藏与评论意图 / 商品页点击 / 站外购买行为</span>。若“搜索提升明显、即时成交一般”，说明平台首先该加强的可能是<b>内容归因与商家承接能力</b>，而不是急着把所有交易环节吃下来。</p>
+</div>
+</div>
+</div>
+<div class="test-card">
+<div class="test-num">02</div>
+<div class="test-body">
+<div class="test-title">什么样的本地化，才能把“喜欢”推进到“敢买”？</div>
+<div class="test-row">
+<span class="test-label assume">我的假设</span>
+<p>对进入印尼的海外品牌，本地化不只是把文案翻成印尼语。真正影响信任的可能是：<span class="test-metrics">本地创作者背书 + Bahasa Indonesia 表达 + Halal / 产品信息 + 价格与履约确定性</span>。</p>
+</div>
+<div class="test-row">
+<span class="test-label validate">我会怎么验证</span>
+<p>让同一品牌分别测试品牌官方内容、本地达人共创内容、加入本地消费信息的内容，比较搜索、互动、询价与转化差异。我要找的不是“哪条流量最高”，而是<b>哪种信息真正减少了用户下单前的不确定性</b>。</p>
+</div>
+</div>
+</div>
+<div class="test-card">
+<div class="test-num">03</div>
+<div class="test-body">
+<div class="test-title">社区到交易，平台究竟应该自己做到哪一步？</div>
+<div class="test-row">
+<span class="test-label assume">我的假设</span>
+<p>印尼已有成熟的电商、支付与物流基础设施。小红书早期未必需要重建完整履约体系，更值得先验证自己能否牢牢掌握：<b>发现 → 信任 → 交易归因</b>。</p>
+</div>
+<div class="test-row">
+<span class="test-label validate">我会怎么验证</span>
+<p>比较三种承接路径：<span class="test-metrics">内容→外部电商平台 / 内容→品牌·商家承接页 / 内容→更深的平台内交易能力</span>。重点看转化率、可归因 GMV、商家 ROI、用户流失率、售后成本，再决定是继续强化内容与商家工具，还是进一步进入支付、交易与履约。</p>
+</div>
+</div>
+</div>
+<div class="page-footer">
+<span>三个验证，对应三个决策：内容值不值得继续投、本地化应该投在哪里、交易闭环应该做到多深。</span>
+<span class="page-num">08 / 11</span>
+</div>
+</section>
+<!-- ===================== 第 10 页：参考来源 ===================== -->
+<section class="page">
+<span class="section-label">S O U R C E S · 参考来源</span>
+<h2 class="section-title">主要参考与事实查核来源</h2>
+<ol class="source-list">
+<li><strong>Momentum Works，《Ecommerce in Southeast Asia 2025/2026》</strong>— 平台 GMV、份额、内容电商占比（A/B）。</li>
+<li><strong>DataReportal (We Are Social)，《Digital 2025: Indonesia》</strong>— 人口、互联网、社媒、年龄（A）。</li>
+<li><strong>Google–Temasek–Bain，《e-Conomy SEA 2024/2025》</strong>— 数字经济与电商宽口径 GMV（B）。</li>
+<li><strong>Katadata / DataIndonesia.id、Sensor Tower（经 CNBC 引述）</strong>— 印尼 GMV、App 下载与使用时长（B）。</li>
+<li><strong>印尼本地媒体（INFOBRAND、retailnews.asia 等）</strong>— 蜜雪 / MINISO 门店、Halal、关店数据（B）。</li>
+<li><strong>Reuters（2025.1）</strong>— RedNote 登顶美国 App Store、TikTok 难民现象（A）。</li>
+<li><strong>公开报道（界面 / 36氪 / 虎嗅 / 雪球等，2026）</strong>— 小红书业务里程碑。<span style="color:var(--text-muted)">注：营收、广告占比、GMV、组织架构等为第三方估算，非官方披露，引用以官方为准。</span></li>
+<li class="self">★ <strong>Wu, Z. (2026). Burdened Desirability: The Making of Everyday China in a Jakarta Restaurant.</strong> IHEID 硕士论文 — 本作品集田野观察（第 7 页）的一手民族志来源。</li>
+</ol>
+<div class="note" style="margin-top: 8mm;">
+    证据等级：A＝官方 / 一手直接支持；B＝两个及以上可信二手互证；★＝作者一手田野。<br/>
+    全部采用公开可核查资料；市场事实 / 分析推论 / 待验证假设三重区分，不混同、不写为因果。
+  </div>
+<div class="page-footer">
+<span>Demo · 仅用于求职场景</span>
+<span class="page-num">09 / 11</span>
+</div>
+</section><section class="page page--cover-letter" style="padding-top:22mm; padding-bottom:16mm;">
+<div class="section-eyebrow">PART 2 · 中文 Cover Letter</div>
+<h2 class="section-title">求职信 · 致小红书 HR</h2>
+<div class="letter-meta">
+<div>吴卓然 ｜ wuzhuoran2001@126.com ｜ +86 157 0152 2697</div>
+<div>2026 年 8 月</div>
+</div>
+<h3 class="h3 h3--letter">为什么是现在的小红书</h3>
+<p>我关注小红书，也因为它正处在国际化与跨境商业化加速的节点：2025 年 3 月启动“电商出海领航计划”，首期覆盖美国、中国香港和中国澳门；2026 年 4 月成立海外业务部门 <strong>Rednote</strong>；公开报道显示，<strong>Redshop</strong> 于 2026 年 7 月上线，并在 8 月重启定向邀约，覆盖美国、英国、澳大利亚、新加坡、马来西亚及港澳等多个市场。对我来说，这意味着“内容如何跨文化建立信任、再被本地供给与交易承接”不再只是研究问题，而是一道正在发生的业务题。</p>
+<div class="intl-timeline-wrap">
+<div class="intl-timeline-title">国际化进程时间线</div>
+<div class="intl-timeline">
+<div class="intl-card">
+<div class="intl-date">2025.1</div>
+<div class="intl-head"><em>RedNote</em> 登顶美国 App Store</div>
+<div class="intl-body">TikTok 禁令担忧下，大量美国用户涌入，小红书一度登上美国应用商店下载榜首。</div>
+</div>
+<div class="intl-card">
+<div class="intl-date">2025.3</div>
+<div class="intl-head">电商出海领航计划</div>
+<div class="intl-body">3 月 10 日推出，首期覆盖美国、中国香港和中国澳门，并向部分商家开放内测。</div>
+</div>
+<div class="intl-card">
+<div class="intl-date">2026.4</div>
+<div class="intl-head">成立 <em>Rednote</em> 海外业务部门</div>
+<div class="intl-body">内部信宣布开启国际化业务从 0 到 1，海外业务部门向 CEO 星矢汇报。</div>
+</div>
+<div class="intl-card intl-card--last">
+<div class="intl-date">2026.7–8</div>
+<div class="intl-head"><em>Redshop</em> 上线并重启定向邀约</div>
+<div class="intl-body">覆盖美、英、澳、新加坡、马来西亚及港澳等多个市场；美国直邮率先开放。</div>
+</div>
+</div>
+<div class="intl-source-note">注：以上均为公开报道口径；Redshop 市场范围仍处于逐步开放阶段。</div>
+</div>
+<h3 class="h3 h3--letter" style="margin-top:6mm;">给 HR 的一段话</h3>
+<p>您好，我是吴卓然，IHEID 人类学与社会学硕士，正在申请 RED Business Trainee。过去几年的经历看起来分散：我做过微博电商的商家与内容协同，在印尼交换并进入雅加达企业现场做参与式观察，也接受了长期的研究训练；但它们最终训练的是同一件事——<strong>从用户和现场出发，把模糊的问题拆成可验证的判断，再在多方协作里把事情推进下去。</strong></p>
+<blockquote class="quote quote--letter">我想继续学习的，是如何把“内容理解”转成商业判断，再把判断落到真正的业务结果。</blockquote>
+<p>这也是我申请小红书商业培训生的原因。内容社区、商业化与国际化恰好交叉在我最感兴趣、也最愿意长期积累的地方。如果有机会加入，我希望先从具体业务做起，把研究敏感度、内容电商经验和跨文化协作能力变成可被验证的结果。</p>
+<div class="signature signature--letter">
+<div class="signature__name">吴卓然 · Zhuoran Wu</div>
+<div class="signature__meta">IHEID 人类学与社会学硕士 · 2026 届</div>
+</div>
+<div class="page-footer">
+<span>Part 2 · 求职动机</span>
+<span class="page-num">10 / 11</span>
+</div>
+</section>
+<!-- ===================== 第 11 页：完整结尾页 ===================== -->
+<section class="page page--end">
+<div class="end__big">感谢您读到这里。</div>
+<div class="end__small">Whether or not we end up working together —</div>
+<div class="end__small">I hope you enjoyed reading this as much as I enjoyed writing it.</div>
+<div class="end__contact">
+<div class="end__contact-row"><span>Email</span><span>wuzhuoran2001@126.com</span></div>
+<div class="end__contact-row"><span>电话</span><span>+86 157 0152 2697</span></div>
+<div class="end__contact-row"><span>常驻</span><span>日内瓦 · 上海 · 雅加达（视项目安排）</span></div>
+<div class="end__contact-row"><span>话题</span><span>东南亚市场 · 内容电商 · 小红书国际化 · 跨文化本地化</span></div>
+</div>
+<div class="end__footer">
+<span>Demo · 仅用于求职场景</span>
+<span>2026</span>
+</div>
+</section>
+</body>
+</html>
